@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Camp Buddy 互动攻略</title>
+    <meta
+      name="description"
+      content="Camp Buddy 五条路线 Perfect Ending 互动攻略，支持路线筛选、分歧跳转与本地进度保存。"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="#/routes" class="brand">
+          <span class="brand-kicker">Camp Buddy</span>
+          <strong>互动攻略站</strong>
+        </a>
+        <nav class="top-nav">
+          <a href="#/routes">路线总览</a>
+          <button id="resetAllProgressBtn" type="button">重置进度</button>
+        </nav>
+      </header>
+      <div class="header-stickers" aria-hidden="true">
+        <span class="floating">⛺</span>
+        <span class="floating delay-a">🧢</span>
+        <span class="floating delay-b">🌲</span>
+        <span class="floating delay-c">🎒</span>
+        <span class="floating delay-d">⭐</span>
+      </div>
+
+      <main id="app" class="app-root" aria-live="polite"></main>
+    </div>
+
+    <div id="ageGate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="ageGateTitle">
+      <div class="age-gate-card">
+        <p class="gate-label">访问确认</p>
+        <h2 id="ageGateTitle">本攻略含 18+ 内容</h2>
+        <p>仅限在你所在地区合法且符合年龄要求的前提下访问。</p>
+        <div class="gate-actions">
+          <button id="confirmAgeBtn" type="button">我已成年并继续</button>
+          <button id="leaveBtn" type="button" class="ghost">退出页面</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="data/guides.js"></script>
+    <script src="scripts/app.js"></script>
+  </body>
+</html>
